@@ -1,0 +1,50 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #222;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Typography */
+
+h1 {
+  color: #fafafa;
+  margin-bottom: 0.5em;
+}
+
+/* Layout */
+
+h1,
+p {
+  margin: 0;
+}
+
+.stock-display-container {
+  width: 100%;
+  max-width: 320px;
+  padding: 1.5em;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  background-color: white;
+  border: 6px solid #2ddacb;
+}
+
+img {
+  max-width: 15px;
+  margin-left: 5px;
+}
